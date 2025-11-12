@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>501 Bacon Masters — Belizean Thick-Cut, Applewood-Smoked Bacon</title>
+  <meta name="description" content="For Bacon Lovers, by Bacon Lovers. Crafted with pride and precision, 501 Bacon Masters delivers thick-cut, applewood-smoked perfection made in Belize." />
+  <meta property="og:title" content="501 Bacon Masters" />
+  <meta property="og:description" content="Thick-cut, applewood-smoked perfection made in Belize." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta name="theme-color" content="#001142" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero">Skip to content</a>
+  <header class="nav" aria-label="Main Navigation">
+    <div class="brandblock">
+      <div class="brandblock__title">501 Bacon Masters</div>
+    </div>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span class="nav__bar bar1"></span>
+      <span class="nav__bar bar2"></span>
+      <span class="nav__bar bar3"></span>
+    </button>
+    <nav class="nav__links" role="navigation">
+      <a href="#about">About</a>
+      <a href="#bacon">Our Bacon</a>
+      <a href="#b2b">For Restaurants</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div id="mobileMenu" class="mobile-menu" role="dialog" aria-modal="true" aria-hidden="true">
+      <nav class="mobile-menu__links">
+        <a href="#about">About</a>
+        <a href="#bacon">Our Bacon</a>
+        <a href="#b2b">For Restaurants</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="hero" class="hero hero--light" tabindex="-1">
+    <div class="hero__content container">
+      <img class="hero__logo" src="assets/logo.png" alt="501 Bacon Masters logo">
+      <h1 class="hero__title">For Bacon Lovers, by Bacon Lovers.</h1>
+      <p class="hero__subtitle">Crafted with pride and precision, 501 Bacon Masters delivers thick-cut, applewood-smoked perfection made in Belize.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="mailto:501BaconMasters@gmail.com">Contact Us</a>
+      </div>
+    </div>
+    <div class="hero__credit">Thick-Cut • Applewood-Smoked • Belizean Bacon</div>
+  </main>
+
+  <section id="about" class="section section--about section--light">
+    <div class="container">
+      <h2 class="section__title">About Us</h2>
+      <p class="section__lead">501 Bacon Masters is a Belizean craft smokehouse dedicated to one thing: making bacon to chef-level standards.</p>
+      <p>We hand-select every cut, cure with care, and slow-smoke to a precise finish for thick, consistent slices with clean, balanced flavor. No shortcuts — just pride, precision, and mastery.</p>
+    </div>
+  </section>
+
+  <section id="bacon" class="section section--bacon section--alt">
+    <div class="container">
+      <h2 class="section__title">Our Bacon</h2>
+      <h3 class="section__kicker">Applewood-Smoked Perfection</h3>
+      <p>Our signature thick-cut bacon brings together sweetness, smoke, and salt in flawless balance. Slow-cured, hand-trimmed, and smoked to a deep golden finish — 501 Bacon Masters delivers that unmistakable "first sizzle" aroma bacon lovers can't get enough of.</p>
+      <ul class="feature-list" role="list">
+        <li><span class="dot"></span>Thick-cut, chef-grade slices</li>
+        <li><span class="dot"></span>Even cure and clean applewood smoke</li>
+        <li><span class="dot"></span>Consistent cook, beautiful presentation</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="b2b" class="section section--light">
+    <div class="container">
+      <h2 class="section__title">For Restaurants &amp; Hotels</h2>
+      <p>Your guests know bacon, and they expect the same rich flavor and perfect texture of the high-quality bacon products they enjoy internationally. At 501 Bacon Masters, we deliver that same standard locally.</p>
+      <p>That’s why Belize’s top restaurants and hotels choose our premium, thick-cut bacon that never compromises on quality. Each batch is applewood-smoked and precision-cut for consistency you can count on. Your guests know bacon — and so do we.</p>
+      <a class="btn btn--primary" href="mailto:501BaconMasters@gmail.com">Contact for Orders</a>
+    </div>
+  </section>
+
+  <section id="contact" class="section section--alt" aria-labelledby="contact-title">
+    <div class="container contact__grid">
+      <div>
+        <h2 id="contact-title" class="section__title">Get In Touch</h2>
+        <p class="section__lead">Ready to bring Belize’s best bacon to your kitchen? Reach out to our team for orders, partnerships, or general inquiries.</p>
+        <ul class="contact__list" role="list">
+          <li><span class="dot"></span>Email: <a href="mailto:501BaconMasters@gmail.com">501BaconMasters@gmail.com</a></li>
+          <li><span class="dot"></span>Belize City, Belize</li>
+        </ul>
+      </div>
+      <form class="contact__form" onsubmit="return false" aria-label="Contact form (opens email)">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your Name" autocomplete="name" />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Your Email" autocomplete="email" />
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us about your kitchen, menu, or order needs"></textarea>
+        <button class="btn btn--primary" type="submit" onclick="mailtoSubmit()">Send Message</button>
+        <p class="form__note">This form opens your email app to send us a message.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer footer--light">
+    <div class="container footer__inner">
+      <p>© 2025 501 Bacon Masters — Belize City, Belize</p>
+      <p class="credit">Designed by <a href="mailto:sheheen.awe@gmail.com">Sheheen</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
